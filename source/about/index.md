@@ -37,7 +37,7 @@ featured_research:
     venue: "Master's thesis"
     authors: Liuting Chen
     links:
-      - label: paper
+      - label: Royal Danish Library
         url: https://curis.ku.dk/ws/files/588872827/main.pdf
   - title: "I-FLOP: Fast Learning of Order and Parents from Interventional Data"
     image: /assets/research/i-flop-pgm2026.png
